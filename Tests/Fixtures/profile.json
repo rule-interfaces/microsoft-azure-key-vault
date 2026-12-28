@@ -1,0 +1,537 @@
+{
+  "namespace": "Microsoft.Azure.KeyVault",
+  "module": "Microsoft Azure KeyVault",
+  "outer": "Microsoft Azure",
+  "also": [
+    "Tests/Fixtures/keys.json",
+    "Tests/Fixtures/certificates.json"
+  ],
+  "corrections": {
+    "parameters": {
+      "Azure.Core.Foundations.ApiVersionParameter": {
+        "schema": {
+          "type": "string",
+          "const": "2026-04-01"
+        }
+      }
+    },
+    "definitions": {
+      "SecretBundle": {
+        "properties": {
+          "value": {
+            "x-sensitive": true
+          }
+        }
+      },
+      "DeletedSecretBundle": {
+        "properties": {
+          "value": {
+            "x-sensitive": true
+          }
+        }
+      },
+      "SecretSetParameters": {
+        "properties": {
+          "value": {
+            "x-sensitive": true
+          }
+        }
+      },
+      "BackupSecretResult": {
+        "properties": {
+          "value": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "SecretRestoreParameters": {
+        "properties": {
+          "value": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "JsonWebKey": {
+        "properties": {
+          "d": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          },
+          "dp": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          },
+          "dq": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          },
+          "qi": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          },
+          "p": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          },
+          "q": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          },
+          "k": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          },
+          "key_hsm": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          },
+          "n": {
+            "format": "base64url-unpadded"
+          },
+          "e": {
+            "format": "base64url-unpadded"
+          },
+          "x": {
+            "format": "base64url-unpadded"
+          },
+          "y": {
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "BackupKeyResult": {
+        "properties": {
+          "value": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "KeyRestoreParameters": {
+        "properties": {
+          "value": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "KeyOperationsParameters": {
+        "properties": {
+          "value": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          },
+          "iv": {
+            "format": "base64url-unpadded"
+          },
+          "aad": {
+            "format": "base64url-unpadded"
+          },
+          "tag": {
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "KeyOperationResult": {
+        "properties": {
+          "value": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          },
+          "iv": {
+            "format": "base64url-unpadded"
+          },
+          "tag": {
+            "format": "base64url-unpadded"
+          },
+          "aad": {
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "RandomBytes": {
+        "properties": {
+          "value": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "KeyReleaseResult": {
+        "properties": {
+          "value": {
+            "x-sensitive": true
+          }
+        }
+      },
+      "KeyReleaseParameters": {
+        "properties": {
+          "target": {
+            "x-sensitive": true
+          }
+        }
+      },
+      "SecureKeyUnWrapOperationParameters": {
+        "properties": {
+          "value": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          },
+          "target": {
+            "x-sensitive": true
+          }
+        }
+      },
+      "SecureKeyOperationResult": {
+        "properties": {
+          "value": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "BackupCertificateResult": {
+        "properties": {
+          "value": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "CertificateRestoreParameters": {
+        "properties": {
+          "value": {
+            "x-sensitive": true,
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "CertificateImportParameters": {
+        "properties": {
+          "value": {
+            "x-sensitive": true
+          },
+          "pwd": {
+            "x-sensitive": true
+          }
+        }
+      },
+      "IssuerCredentials": {
+        "properties": {
+          "pwd": {
+            "x-sensitive": true
+          }
+        }
+      },
+      "DeletionRecoveryLevel": {
+        "x-ms-enum": null
+      },
+      "JsonWebKeyCurveName": {
+        "x-ms-enum": null
+      },
+      "JsonWebKeyType": {
+        "x-ms-enum": null
+      },
+      "Attributes": {
+        "properties": {
+          "nbf": {
+            "x-ms-client-name": null
+          },
+          "exp": {
+            "x-ms-client-name": null
+          }
+        }
+      },
+      "KeyAttestation": {
+        "properties": {
+          "certificatePemFile": {
+            "format": "base64url-unpadded"
+          },
+          "privateKeyAttestation": {
+            "format": "base64url-unpadded"
+          },
+          "publicKeyAttestation": {
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "KeyReleasePolicy": {
+        "properties": {
+          "data": {
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "KeySignParameters": {
+        "properties": {
+          "value": {
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "KeyVerifyParameters": {
+        "properties": {
+          "digest": {
+            "format": "base64url-unpadded"
+          },
+          "value": {
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "CertificateBundle": {
+        "properties": {
+          "x5t": {
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "CertificateItem": {
+        "properties": {
+          "x5t": {
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "DeletedCertificateBundle": {
+        "properties": {
+          "x5t": {
+            "format": "base64url-unpadded"
+          }
+        }
+      },
+      "DeletedCertificateItem": {
+        "properties": {
+          "x5t": {
+            "format": "base64url-unpadded"
+          }
+        }
+      }
+    },
+    "paths": {
+      "/secrets/{secret-name}": {
+        "get": {
+          "operationId": "GetLatestSecret",
+          "parameters": [
+            {
+              "$ref": "#/parameters/Azure.Core.Foundations.ApiVersionParameter"
+            },
+            {
+              "name": "secret-name",
+              "in": "path",
+              "required": true,
+              "type": "string"
+            },
+            {
+              "name": "outContentType",
+              "in": "query",
+              "required": false,
+              "type": "string"
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "The request has succeeded.",
+              "schema": {
+                "$ref": "#/definitions/SecretBundle"
+              }
+            }
+          }
+        }
+      },
+      "/keys/{key-name}": {
+        "get": {
+          "operationId": "GetLatestKey",
+          "parameters": [
+            {
+              "$ref": "#/parameters/Azure.Core.Foundations.ApiVersionParameter"
+            },
+            {
+              "name": "key-name",
+              "in": "path",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "The request has succeeded.",
+              "schema": {
+                "$ref": "#/definitions/KeyBundle"
+              }
+            }
+          }
+        }
+      },
+      "/certificates/{certificate-name}": {
+        "get": {
+          "operationId": "GetLatestCertificate",
+          "parameters": [
+            {
+              "$ref": "#/parameters/Azure.Core.Foundations.ApiVersionParameter"
+            },
+            {
+              "name": "certificate-name",
+              "in": "path",
+              "required": true,
+              "type": "string"
+            }
+          ],
+          "responses": {
+            "200": {
+              "description": "The request has succeeded.",
+              "schema": {
+                "$ref": "#/definitions/CertificateBundle"
+              }
+            }
+          }
+        }
+      },
+      "/pages/secrets": {
+        "get": {
+          "operationId": "GetSecretsPage",
+          "x-address": "url",
+          "x-lists": true,
+          "responses": {
+            "200": {
+              "description": "The request has succeeded.",
+              "schema": {
+                "$ref": "#/definitions/SecretListResult"
+              }
+            }
+          }
+        }
+      },
+      "/pages/deletedsecrets": {
+        "get": {
+          "operationId": "GetDeletedSecretsPage",
+          "x-address": "url",
+          "x-lists": true,
+          "responses": {
+            "200": {
+              "description": "The request has succeeded.",
+              "schema": {
+                "$ref": "#/definitions/DeletedSecretListResult"
+              }
+            }
+          }
+        }
+      },
+      "/pages/keys": {
+        "get": {
+          "operationId": "GetKeysPage",
+          "x-address": "url",
+          "x-lists": true,
+          "responses": {
+            "200": {
+              "description": "The request has succeeded.",
+              "schema": {
+                "$ref": "#/definitions/KeyListResult"
+              }
+            }
+          }
+        }
+      },
+      "/pages/deletedkeys": {
+        "get": {
+          "operationId": "GetDeletedKeysPage",
+          "x-address": "url",
+          "x-lists": true,
+          "responses": {
+            "200": {
+              "description": "The request has succeeded.",
+              "schema": {
+                "$ref": "#/definitions/DeletedKeyListResult"
+              }
+            }
+          }
+        }
+      },
+      "/pages/certificates": {
+        "get": {
+          "operationId": "GetCertificatesPage",
+          "x-address": "url",
+          "x-lists": true,
+          "responses": {
+            "200": {
+              "description": "The request has succeeded.",
+              "schema": {
+                "$ref": "#/definitions/CertificateListResult"
+              }
+            }
+          }
+        }
+      },
+      "/pages/issuers": {
+        "get": {
+          "operationId": "GetCertificateIssuersPage",
+          "x-address": "url",
+          "x-lists": true,
+          "responses": {
+            "200": {
+              "description": "The request has succeeded.",
+              "schema": {
+                "$ref": "#/definitions/CertificateIssuerListResult"
+              }
+            }
+          }
+        }
+      },
+      "/pages/deletedcertificates": {
+        "get": {
+          "operationId": "GetDeletedCertificatesPage",
+          "x-address": "url",
+          "x-lists": true,
+          "responses": {
+            "200": {
+              "description": "The request has succeeded.",
+              "schema": {
+                "$ref": "#/definitions/DeletedCertificateListResult"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "steps": {
+    "/deletedsecrets": "deletedSecrets",
+    "/pages/deletedsecrets": "deletedSecrets",
+    "/deletedkeys": "deletedKeys",
+    "/pages/deletedkeys": "deletedKeys",
+    "/deletedcertificates": "deletedCertificates",
+    "/pages/deletedcertificates": "deletedCertificates",
+    "/rng": "randomBytes",
+    "/keys/{key-name}/rotationpolicy": "rotationPolicy",
+    "/secrets/{secret-name}/{secret-version}": "secret",
+    "/keys/{key-name}/{key-version}": "key",
+    "/certificates/{certificate-name}/{certificate-version}": "certificate",
+    "/certificates/issuers/{issuer-name}": "issuer"
+  },
+  "operations": {
+    "GET /secrets": "list",
+    "GET /deletedsecrets": "list",
+    "GET /keys": "list",
+    "GET /deletedkeys": "list",
+    "GET /certificates": "list",
+    "GET /deletedcertificates": "list",
+    "GET /certificates/issuers": "list",
+    "GET /secrets/{secret-name}/versions": "list",
+    "GET /keys/{key-name}/versions": "list",
+    "GET /certificates/{certificate-name}/versions": "list",
+    "PUT /secrets/{secret-name}": "set",
+    "PUT /keys/{key-name}": "import",
+    "PUT /certificates/contacts": "set",
+    "PUT /certificates/issuers/{issuer-name}": "set",
+    "PUT /keys/{key-name}/rotationpolicy": "set",
+    "POST /keys/{key-name}/{key-version}/wrapkey": "wrapKey",
+    "POST /keys/{key-name}/{key-version}/unwrapkey": "unwrapKey",
+    "POST /keys/{key-name}/{key-version}/securewrapkey": "secureWrapKey",
+    "POST /keys/{key-name}/{key-version}/secureunwrapkey": "secureUnwrapKey"
+  },
+  "types": {
+    "Error": "ErrorDetail"
+  }
+}

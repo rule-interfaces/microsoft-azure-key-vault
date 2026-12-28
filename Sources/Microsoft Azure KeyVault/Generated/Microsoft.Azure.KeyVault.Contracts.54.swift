@@ -1,0 +1,18 @@
+public import Microsoft_Azure_KeyVault_Types
+
+extension Microsoft.Azure.KeyVault.Path.Certificates.Item {
+    public struct Versions: Sendable {
+        package let contract: MicrosoftAzureKeyVaultContracts.API
+        package let certificateName: String
+    }
+}
+
+extension Microsoft.Azure.KeyVault.Path.Certificates.Item {
+    public var versions: Microsoft.Azure.KeyVault.Path.Certificates.Item.Versions { .init(contract: contract, certificateName: certificateName) }
+}
+
+extension Microsoft.Azure.KeyVault.Path.Certificates.Item.Versions {
+    public func list(maxresults: Int32? = nil) async throws(Microsoft.Azure.KeyVault.Failure) -> Microsoft.Azure.KeyVault.CertificateListResult {
+        try await self.contract.certificates.versions.list(certificateName: self.certificateName, MicrosoftAzureKeyVaultContracts.API.Certificates.Versions.Request.ListQuery(maxresults: maxresults))
+    }
+}
