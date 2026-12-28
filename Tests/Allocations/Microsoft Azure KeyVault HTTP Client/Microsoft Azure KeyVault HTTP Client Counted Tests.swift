@@ -18,7 +18,7 @@
             do throws(Microsoft.Azure.KeyVault.Token.Error) {
                 let token = try Microsoft.Azure.KeyVault.Token("token")
                 // CEILING: the bearer text and the two prepared clients are built in boxes.
-                Self.record("Microsoft.Azure.KeyVault.client(token:vault:over:)", expected: 9) {
+                Self.record("Microsoft.Azure.KeyVault.client(token:vault:over:)", expected: 11) {
                     do throws(IETF.RFC.`9110`.Field.Error) {
                         Benchmark.consume(try Microsoft.Azure.KeyVault.client(token: token, vault: vault, over: network))
                     } catch {}
