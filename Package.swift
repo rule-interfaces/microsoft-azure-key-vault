@@ -12,13 +12,13 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Microsoft Azure KeyVault", targets: ["Microsoft Azure KeyVault"]),
-        .library(name: "Microsoft Azure KeyVault HTTP Client", targets: ["Microsoft Azure KeyVault HTTP Client"]),
-        .library(name: "Microsoft Azure KeyVault Test Support", targets: ["Microsoft Azure KeyVault Test Support"]),
+        .library(name: "Microsoft Azure Key Vault", targets: ["Microsoft Azure Key Vault"]),
+        .library(name: "Microsoft Azure Key Vault HTTP Client", targets: ["Microsoft Azure Key Vault HTTP Client"]),
+        .library(name: "Microsoft Azure Key Vault Test Support", targets: ["Microsoft Azure Key Vault Test Support"]),
     ],
     traits: [
-        .trait(name: "HTTPClient", description: "Microsoft Azure KeyVault HTTP Client: the vault's address and the token over http-client"),
-        .trait(name: "Generator", description: "Microsoft Azure KeyVault Generator: writes each Generated folder of Sources from the pinned description"),
+        .trait(name: "HTTPClient", description: "Microsoft Azure Key Vault HTTP Client: the vault's address and the token over http-client"),
+        .trait(name: "Generator", description: "Microsoft Azure Key Vault Generator: writes each Generated folder of Sources from the pinned description"),
     ],
     dependencies: [
         .package(url: "https://github.com/rule-codes/microsoft-azure", branch: "main"),
@@ -46,7 +46,7 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "Microsoft Azure KeyVault Types",
+            name: "Microsoft Azure Key Vault Types",
             dependencies: [
                 .product(name: "Byte", package: "byte"),
                 .product(name: "Coder", package: "coder"),
@@ -63,7 +63,7 @@ let package = Package(
             ]
         ),
         .target(
-            name: "Microsoft Azure KeyVault",
+            name: "Microsoft Azure Key Vault",
             dependencies: [
                 .product(name: "Byte", package: "byte"),
                 .product(name: "Coder Macros", package: "coder"),
@@ -82,34 +82,34 @@ let package = Package(
                 .product(name: "JSON", package: "json"),
                 .product(name: "JSON IETF RFC 4648", package: "json"),
                 .product(name: "JSON Macros", package: "json"),
-                .target(name: "Microsoft Azure KeyVault Types"),
+                .target(name: "Microsoft Azure Key Vault Types"),
             ]
         ),
         .target(
-            name: "Microsoft Azure KeyVault HTTP Client",
+            name: "Microsoft Azure Key Vault HTTP Client",
             dependencies: [
                 .product(name: "HTTP Client", package: "http-client", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "HTTP Client Interface", package: "http-client", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "IETF RFC 3986", package: "ietf-rfc-3986", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "IETF RFC 6750", package: "ietf-rfc-6750", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "IETF RFC 9110", package: "ietf-rfc-9110", condition: .when(traits: ["HTTPClient"])),
-                .target(name: "Microsoft Azure KeyVault"),
+                .target(name: "Microsoft Azure Key Vault"),
             ]
         ),
         .target(
-            name: "Microsoft Azure KeyVault Test Support",
+            name: "Microsoft Azure Key Vault Test Support",
             dependencies: [
-                .target(name: "Microsoft Azure KeyVault")
+                .target(name: "Microsoft Azure Key Vault")
             ]
         ),
         .executableTarget(
-            name: "Microsoft Azure KeyVault Generator",
+            name: "Microsoft Azure Key Vault Generator",
             dependencies: [
                 .product(name: "OpenAPI Interface Command", package: "openapi", condition: .when(traits: ["Generator"]))
             ]
         ),
         .testTarget(
-            name: "Microsoft Azure KeyVault HTTP Client Tests",
+            name: "Microsoft Azure Key Vault HTTP Client Tests",
             dependencies: [
                 .product(name: "Byte", package: "byte"),
                 .product(name: "HTTP", package: "http"),
@@ -119,34 +119,34 @@ let package = Package(
                 .product(name: "HTTP Router Interface", package: "http-router"),
                 .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "IETF RFC 9110", package: "ietf-rfc-9110"),
-                .target(name: "Microsoft Azure KeyVault"),
-                .target(name: "Microsoft Azure KeyVault HTTP Client"),
+                .target(name: "Microsoft Azure Key Vault"),
+                .target(name: "Microsoft Azure Key Vault HTTP Client"),
             ]
         ),
         .testTarget(
-            name: "Microsoft Azure KeyVault Test Support Tests",
+            name: "Microsoft Azure Key Vault Test Support Tests",
             dependencies: [
                 .product(name: "Byte", package: "byte"),
                 .product(name: "HTTP", package: "http"),
                 .product(name: "HTTP Router", package: "http-router"),
                 .product(name: "HTTP Router Interface", package: "http-router"),
                 .product(name: "IETF RFC 9110", package: "ietf-rfc-9110"),
-                .target(name: "Microsoft Azure KeyVault"),
-                .target(name: "Microsoft Azure KeyVault Test Support"),
+                .target(name: "Microsoft Azure Key Vault"),
+                .target(name: "Microsoft Azure Key Vault Test Support"),
             ]
         ),
         .testTarget(
-            name: "Microsoft Azure KeyVault Tests",
+            name: "Microsoft Azure Key Vault Tests",
             dependencies: [
                 .product(name: "JSON", package: "json"),
-                .target(name: "Microsoft Azure KeyVault"),
+                .target(name: "Microsoft Azure Key Vault"),
             ]
         ),
         .testTarget(
-            name: "Microsoft Azure KeyVault Types Tests",
+            name: "Microsoft Azure Key Vault Types Tests",
             dependencies: [
                 .product(name: "JSON", package: "json"),
-                .target(name: "Microsoft Azure KeyVault Types"),
+                .target(name: "Microsoft Azure Key Vault Types"),
             ]
         ),
     ],

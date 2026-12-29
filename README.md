@@ -9,15 +9,15 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 ## Install
 
 - `.package(url: "https://github.com/rule-interfaces/microsoft-azure-key-vault", branch: "main")`
-- `.product(name: "Microsoft Azure KeyVault", package: "microsoft-azure-key-vault")`
-- `.product(name: "Microsoft Azure KeyVault HTTP Client", package: "microsoft-azure-key-vault")`, which needs `traits: ["HTTPClient"]` on the `.package` line
-- `.product(name: "Microsoft Azure KeyVault Test Support", package: "microsoft-azure-key-vault")`
+- `.product(name: "Microsoft Azure Key Vault", package: "microsoft-azure-key-vault")`
+- `.product(name: "Microsoft Azure Key Vault HTTP Client", package: "microsoft-azure-key-vault")`, which needs `traits: ["HTTPClient"]` on the `.package` line
+- `.product(name: "Microsoft Azure Key Vault Test Support", package: "microsoft-azure-key-vault")`
 
 ## Products
 
-- `Microsoft Azure KeyVault` (library)
-- `Microsoft Azure KeyVault HTTP Client` (library)
-- `Microsoft Azure KeyVault Test Support` (library)
+- `Microsoft Azure Key Vault` (library)
+- `Microsoft Azure Key Vault HTTP Client` (library)
+- `Microsoft Azure Key Vault Test Support` (library)
 
 ## Traits
 
