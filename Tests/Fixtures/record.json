@@ -78,13 +78,13 @@
     "PUT /secrets/{secret-name}": "secrets(_:).set"
   },
   "cases": {
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Create.Crv": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Create.Crv": {
       "P-256": "p256",
       "P-256K": "p256K",
       "P-384": "p384",
       "P-521": "p521"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Create.KeyOps": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Create.KeyOps": {
       "decrypt": "decrypt",
       "encrypt": "encrypt",
       "export": "export",
@@ -94,7 +94,7 @@
       "verify": "verify",
       "wrapKey": "wrapKey"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Create.Kty": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Create.Kty": {
       "EC": "ec",
       "EC-HSM": "ecHsm",
       "RSA": "rsa",
@@ -102,7 +102,7 @@
       "oct": "oct",
       "oct-HSM": "octHsm"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Decrypt.Alg": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Decrypt.Alg": {
       "A128CBC": "a128cbc",
       "A128CBCPAD": "a128cbcpad",
       "A128GCM": "a128gcm",
@@ -121,7 +121,7 @@
       "RSA-OAEP-256": "rsaOaep256",
       "RSA1_5": "rsa15"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Encrypt.Alg": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Encrypt.Alg": {
       "A128CBC": "a128cbc",
       "A128CBCPAD": "a128cbcpad",
       "A128GCM": "a128gcm",
@@ -140,12 +140,12 @@
       "RSA-OAEP-256": "rsaOaep256",
       "RSA1_5": "rsa15"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Release.Enc": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Release.Enc": {
       "CKM_RSA_AES_KEY_WRAP": "ckmRsaAesKeyWrap",
       "RSA_AES_KEY_WRAP_256": "rsaAesKeyWrap256",
       "RSA_AES_KEY_WRAP_384": "rsaAesKeyWrap384"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.SecureUnwrapKey.Alg": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.SecureUnwrapKey.Alg": {
       "A128KW": "a128kw",
       "A128KWPAD": "a128kwpad",
       "A192KW": "a192kw",
@@ -156,7 +156,7 @@
       "CKM_AES_KEY_WRAP_PAD": "ckmAesKeyWrapPad",
       "RSA-OAEP-256": "rsaOaep256"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.SecureWrapKey.Alg": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.SecureWrapKey.Alg": {
       "A128KW": "a128kw",
       "A128KWPAD": "a128kwpad",
       "A192KW": "a192kw",
@@ -167,7 +167,7 @@
       "CKM_AES_KEY_WRAP_PAD": "ckmAesKeyWrapPad",
       "RSA-OAEP-256": "rsaOaep256"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Sign.Alg": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Sign.Alg": {
       "ES256": "es256",
       "ES256K": "es256k",
       "ES384": "es384",
@@ -183,7 +183,7 @@
       "RS512": "rs512",
       "RSNULL": "rsnull"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.UnwrapKey.Alg": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.UnwrapKey.Alg": {
       "A128CBC": "a128cbc",
       "A128CBCPAD": "a128cbcpad",
       "A128GCM": "a128gcm",
@@ -202,7 +202,7 @@
       "RSA-OAEP-256": "rsaOaep256",
       "RSA1_5": "rsa15"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Update.KeyOps": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Update.KeyOps": {
       "decrypt": "decrypt",
       "encrypt": "encrypt",
       "export": "export",
@@ -212,7 +212,7 @@
       "verify": "verify",
       "wrapKey": "wrapKey"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Verify.Alg": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Verify.Alg": {
       "ES256": "es256",
       "ES256K": "es256k",
       "ES384": "es384",
@@ -228,7 +228,7 @@
       "RS512": "rs512",
       "RSNULL": "rsnull"
     },
-    "Microsoft.Azure.KeyVault.API.Keys.Request.WrapKey.Alg": {
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.WrapKey.Alg": {
       "A128CBC": "a128cbc",
       "A128CBCPAD": "a128cbcpad",
       "A128GCM": "a128gcm",
@@ -247,15 +247,15 @@
       "RSA-OAEP-256": "rsaOaep256",
       "RSA1_5": "rsa15"
     },
-    "Microsoft.Azure.KeyVault.API.Secrets.Request.GetSecretNameSecretVersionQuery.OutContentType": {
+    "Microsoft.Azure.`Key Vault`.API.Secrets.Request.GetSecretNameSecretVersionQuery.OutContentType": {
       "application/x-pem-file": "applicationXPemFile",
       "application/x-pkcs12": "applicationXPkcs12"
     },
-    "Microsoft.Azure.KeyVault.Action.ActionType": {
+    "Microsoft.Azure.`Key Vault`.Action.ActionType": {
       "AutoRenew": "autoRenew",
       "EmailContacts": "emailContacts"
     },
-    "Microsoft.Azure.KeyVault.CertificateAttributes.RecoveryLevel": {
+    "Microsoft.Azure.`Key Vault`.CertificateAttributes.RecoveryLevel": {
       "CustomizedRecoverable": "customizedRecoverable",
       "CustomizedRecoverable+ProtectedSubscription": "customizedRecoverableProtectedSubscription",
       "CustomizedRecoverable+Purgeable": "customizedRecoverablePurgeable",
@@ -264,13 +264,13 @@
       "Recoverable+ProtectedSubscription": "recoverableProtectedSubscription",
       "Recoverable+Purgeable": "recoverablePurgeable"
     },
-    "Microsoft.Azure.KeyVault.JsonWebKey.Crv": {
+    "Microsoft.Azure.`Key Vault`.JsonWebKey.Crv": {
       "P-256": "p256",
       "P-256K": "p256K",
       "P-384": "p384",
       "P-521": "p521"
     },
-    "Microsoft.Azure.KeyVault.JsonWebKey.Kty": {
+    "Microsoft.Azure.`Key Vault`.JsonWebKey.Kty": {
       "EC": "ec",
       "EC-HSM": "ecHsm",
       "RSA": "rsa",
@@ -278,7 +278,7 @@
       "oct": "oct",
       "oct-HSM": "octHsm"
     },
-    "Microsoft.Azure.KeyVault.KeyAttributes.RecoveryLevel": {
+    "Microsoft.Azure.`Key Vault`.KeyAttributes.RecoveryLevel": {
       "CustomizedRecoverable": "customizedRecoverable",
       "CustomizedRecoverable+ProtectedSubscription": "customizedRecoverableProtectedSubscription",
       "CustomizedRecoverable+Purgeable": "customizedRecoverablePurgeable",
@@ -287,13 +287,13 @@
       "Recoverable+ProtectedSubscription": "recoverableProtectedSubscription",
       "Recoverable+Purgeable": "recoverablePurgeable"
     },
-    "Microsoft.Azure.KeyVault.KeyProperties.Crv": {
+    "Microsoft.Azure.`Key Vault`.KeyProperties.Crv": {
       "P-256": "p256",
       "P-256K": "p256K",
       "P-384": "p384",
       "P-521": "p521"
     },
-    "Microsoft.Azure.KeyVault.KeyProperties.Kty": {
+    "Microsoft.Azure.`Key Vault`.KeyProperties.Kty": {
       "EC": "ec",
       "EC-HSM": "ecHsm",
       "RSA": "rsa",
@@ -301,11 +301,11 @@
       "oct": "oct",
       "oct-HSM": "octHsm"
     },
-    "Microsoft.Azure.KeyVault.LifetimeActionsType.TypeValue": {
+    "Microsoft.Azure.`Key Vault`.LifetimeActionsType.TypeValue": {
       "Notify": "notify",
       "Rotate": "rotate"
     },
-    "Microsoft.Azure.KeyVault.SecretAttributes.RecoveryLevel": {
+    "Microsoft.Azure.`Key Vault`.SecretAttributes.RecoveryLevel": {
       "CustomizedRecoverable": "customizedRecoverable",
       "CustomizedRecoverable+ProtectedSubscription": "customizedRecoverableProtectedSubscription",
       "CustomizedRecoverable+Purgeable": "customizedRecoverablePurgeable",
@@ -314,7 +314,7 @@
       "Recoverable+ProtectedSubscription": "recoverableProtectedSubscription",
       "Recoverable+Purgeable": "recoverablePurgeable"
     },
-    "Microsoft.Azure.KeyVault.SecureKeyOperationResult.Alg": {
+    "Microsoft.Azure.`Key Vault`.SecureKeyOperationResult.Alg": {
       "A128KW": "a128kw",
       "A128KWPAD": "a128kwpad",
       "A192KW": "a192kw",
@@ -325,7 +325,7 @@
       "CKM_AES_KEY_WRAP_PAD": "ckmAesKeyWrapPad",
       "RSA-OAEP-256": "rsaOaep256"
     },
-    "Microsoft.Azure.KeyVault.X509CertificateProperties.KeyUsage": {
+    "Microsoft.Azure.`Key Vault`.X509CertificateProperties.KeyUsage": {
       "cRLSign": "cRlSign",
       "dataEncipherment": "dataEncipherment",
       "decipherOnly": "decipherOnly",
@@ -338,71 +338,71 @@
     }
   },
   "nested": [
-    "Microsoft.Azure.KeyVault.API.Certificates.Contacts.Request.Set",
-    "Microsoft.Azure.KeyVault.API.Certificates.Issuers.Request.ListQuery",
-    "Microsoft.Azure.KeyVault.API.Certificates.Issuers.Request.Set",
-    "Microsoft.Azure.KeyVault.API.Certificates.Issuers.Request.Update",
-    "Microsoft.Azure.KeyVault.API.Certificates.Pending.Merge.Request.Create",
-    "Microsoft.Azure.KeyVault.API.Certificates.Pending.Request.Update",
-    "Microsoft.Azure.KeyVault.API.Certificates.Policy.Request.Update",
-    "Microsoft.Azure.KeyVault.API.Certificates.Request.Create",
-    "Microsoft.Azure.KeyVault.API.Certificates.Request.Import",
-    "Microsoft.Azure.KeyVault.API.Certificates.Request.ListQuery",
-    "Microsoft.Azure.KeyVault.API.Certificates.Request.Update",
-    "Microsoft.Azure.KeyVault.API.Certificates.Restore.Request.Create",
-    "Microsoft.Azure.KeyVault.API.Certificates.Versions.Request.ListQuery",
-    "Microsoft.Azure.KeyVault.API.DeletedCertificates.Request.ListQuery",
-    "Microsoft.Azure.KeyVault.API.DeletedKeys.Request.ListQuery",
-    "Microsoft.Azure.KeyVault.API.DeletedSecrets.Request.ListQuery",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Create",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Create.Crv",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Create.KeyOps",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Create.Kty",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Decrypt",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Decrypt.Alg",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Encrypt",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Encrypt.Alg",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Import",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.ListQuery",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Release",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Release.Enc",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.SecureUnwrapKey",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.SecureUnwrapKey.Alg",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.SecureWrapKey",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.SecureWrapKey.Alg",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Sign",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Sign.Alg",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.UnwrapKey",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.UnwrapKey.Alg",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Update",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Update.KeyOps",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Verify",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.Verify.Alg",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.WrapKey",
-    "Microsoft.Azure.KeyVault.API.Keys.Request.WrapKey.Alg",
-    "Microsoft.Azure.KeyVault.API.Keys.Restore.Request.Create",
-    "Microsoft.Azure.KeyVault.API.Keys.RotationPolicy.Request.Set",
-    "Microsoft.Azure.KeyVault.API.Keys.Versions.Request.ListQuery",
-    "Microsoft.Azure.KeyVault.API.RandomBytes.Request.Create",
-    "Microsoft.Azure.KeyVault.API.Secrets.Request.GetSecretNameQuery",
-    "Microsoft.Azure.KeyVault.API.Secrets.Request.GetSecretNameSecretVersionQuery",
-    "Microsoft.Azure.KeyVault.API.Secrets.Request.GetSecretNameSecretVersionQuery.OutContentType",
-    "Microsoft.Azure.KeyVault.API.Secrets.Request.ListQuery",
-    "Microsoft.Azure.KeyVault.API.Secrets.Request.Set",
-    "Microsoft.Azure.KeyVault.API.Secrets.Request.Update",
-    "Microsoft.Azure.KeyVault.API.Secrets.Restore.Request.Create",
-    "Microsoft.Azure.KeyVault.API.Secrets.Versions.Request.ListQuery",
-    "Microsoft.Azure.KeyVault.Action.ActionType",
-    "Microsoft.Azure.KeyVault.CertificateAttributes.RecoveryLevel",
-    "Microsoft.Azure.KeyVault.JsonWebKey.Crv",
-    "Microsoft.Azure.KeyVault.JsonWebKey.Kty",
-    "Microsoft.Azure.KeyVault.KeyAttributes.RecoveryLevel",
-    "Microsoft.Azure.KeyVault.KeyProperties.Crv",
-    "Microsoft.Azure.KeyVault.KeyProperties.Kty",
-    "Microsoft.Azure.KeyVault.LifetimeActionsType.TypeValue",
-    "Microsoft.Azure.KeyVault.SecretAttributes.RecoveryLevel",
-    "Microsoft.Azure.KeyVault.SecureKeyOperationResult.Alg",
-    "Microsoft.Azure.KeyVault.X509CertificateProperties.KeyUsage"
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Contacts.Request.Set",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Issuers.Request.ListQuery",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Issuers.Request.Set",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Issuers.Request.Update",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Pending.Merge.Request.Create",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Pending.Request.Update",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Policy.Request.Update",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Request.Create",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Request.Import",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Request.ListQuery",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Request.Update",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Restore.Request.Create",
+    "Microsoft.Azure.`Key Vault`.API.Certificates.Versions.Request.ListQuery",
+    "Microsoft.Azure.`Key Vault`.API.DeletedCertificates.Request.ListQuery",
+    "Microsoft.Azure.`Key Vault`.API.DeletedKeys.Request.ListQuery",
+    "Microsoft.Azure.`Key Vault`.API.DeletedSecrets.Request.ListQuery",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Create",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Create.Crv",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Create.KeyOps",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Create.Kty",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Decrypt",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Decrypt.Alg",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Encrypt",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Encrypt.Alg",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Import",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.ListQuery",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Release",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Release.Enc",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.SecureUnwrapKey",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.SecureUnwrapKey.Alg",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.SecureWrapKey",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.SecureWrapKey.Alg",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Sign",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Sign.Alg",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.UnwrapKey",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.UnwrapKey.Alg",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Update",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Update.KeyOps",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Verify",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.Verify.Alg",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.WrapKey",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Request.WrapKey.Alg",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Restore.Request.Create",
+    "Microsoft.Azure.`Key Vault`.API.Keys.RotationPolicy.Request.Set",
+    "Microsoft.Azure.`Key Vault`.API.Keys.Versions.Request.ListQuery",
+    "Microsoft.Azure.`Key Vault`.API.RandomBytes.Request.Create",
+    "Microsoft.Azure.`Key Vault`.API.Secrets.Request.GetSecretNameQuery",
+    "Microsoft.Azure.`Key Vault`.API.Secrets.Request.GetSecretNameSecretVersionQuery",
+    "Microsoft.Azure.`Key Vault`.API.Secrets.Request.GetSecretNameSecretVersionQuery.OutContentType",
+    "Microsoft.Azure.`Key Vault`.API.Secrets.Request.ListQuery",
+    "Microsoft.Azure.`Key Vault`.API.Secrets.Request.Set",
+    "Microsoft.Azure.`Key Vault`.API.Secrets.Request.Update",
+    "Microsoft.Azure.`Key Vault`.API.Secrets.Restore.Request.Create",
+    "Microsoft.Azure.`Key Vault`.API.Secrets.Versions.Request.ListQuery",
+    "Microsoft.Azure.`Key Vault`.Action.ActionType",
+    "Microsoft.Azure.`Key Vault`.CertificateAttributes.RecoveryLevel",
+    "Microsoft.Azure.`Key Vault`.JsonWebKey.Crv",
+    "Microsoft.Azure.`Key Vault`.JsonWebKey.Kty",
+    "Microsoft.Azure.`Key Vault`.KeyAttributes.RecoveryLevel",
+    "Microsoft.Azure.`Key Vault`.KeyProperties.Crv",
+    "Microsoft.Azure.`Key Vault`.KeyProperties.Kty",
+    "Microsoft.Azure.`Key Vault`.LifetimeActionsType.TypeValue",
+    "Microsoft.Azure.`Key Vault`.SecretAttributes.RecoveryLevel",
+    "Microsoft.Azure.`Key Vault`.SecureKeyOperationResult.Alg",
+    "Microsoft.Azure.`Key Vault`.X509CertificateProperties.KeyUsage"
   ],
   "operations": {
     "DELETE /certificates/contacts": "certificates.contacts.delete()",
