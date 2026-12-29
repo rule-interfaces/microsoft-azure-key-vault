@@ -66,7 +66,6 @@ let package = Package(
             name: "Microsoft Azure KeyVault",
             dependencies: [
                 .product(name: "Byte", package: "byte"),
-                .product(name: "Coder", package: "coder"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "Form", package: "form"),
                 .product(name: "Form IETF RFC 4648", package: "form"),
@@ -89,7 +88,6 @@ let package = Package(
         .target(
             name: "Microsoft Azure KeyVault HTTP Client",
             dependencies: [
-                .product(name: "HTTP", package: "http", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "HTTP Client", package: "http-client", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "HTTP Client Interface", package: "http-client", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "IETF RFC 3986", package: "ietf-rfc-3986", condition: .when(traits: ["HTTPClient"])),
