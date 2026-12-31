@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/secrets.json",
   "namespace": "Microsoft.Azure.`Key Vault`",
   "module": "Microsoft Azure Key Vault",
   "typesModule": "Microsoft Azure Key Vault Types",
