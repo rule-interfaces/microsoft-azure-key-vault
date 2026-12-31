@@ -1,0 +1,19 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Azure/azure-rest-api-specs/main/specification/keyvault/data-plane/Secrets/stable/2026-04-01/secrets.json",
+    "file": "Tests/Fixtures/secrets.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Azure/azure-rest-api-specs/main/specification/keyvault/data-plane/Keys/stable/2026-04-01/keys.json",
+    "file": "Tests/Fixtures/keys.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Azure/azure-rest-api-specs/main/specification/keyvault/data-plane/Certificates/stable/2026-04-01/certificates.json",
+    "file": "Tests/Fixtures/certificates.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Azure/azure-rest-api-specs/main/LICENSE",
+    "file": "Tests/Fixtures/LICENSE",
+    "unchanged": true
+  }
+]

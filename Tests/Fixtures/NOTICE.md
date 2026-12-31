@@ -2,10 +2,11 @@
 
 `secrets.json`, `keys.json` and `certificates.json` in this folder are the descriptions of the Azure Key Vault
 data plane, version 2026-04-01, copied unchanged from https://github.com/Azure/azure-rest-api-specs, the files
-`specification/keyvault/data-plane/{Secrets,Keys,Certificates}/stable/2026-04-01/*.json`, at commit
-`569464e8c8b02ebd1b4d939f899508467528c696`. They were copied on 28 December 2026. They are licensed under the
-MIT Licence, the text of which is in `LICENSE`, unchanged from that commit. The examples that the tests read and
-write are the ones these descriptions name, from the same commit.
+`specification/keyvault/data-plane/{Secrets,Keys,Certificates}/stable/2026-04-01/*.json` on `main`. The weekly update (`.github/workflows/update.yml`) copies them again, from the addresses in `source.json`, so the history of each file says when its copy was made.
+A later version of the API stands in a folder of its own and is not taken by the update. They are licensed under the
+MIT Licence, the text of which is in `LICENSE`, unchanged from there; the update stops when that text changes. The
+examples that the tests read and write are the ones these descriptions named at commit
+`569464e8c8b02ebd1b4d939f899508467528c696`.
 
 The files were not changed by us. What we read differently is in `profile.json`, under `corrections`:
 
