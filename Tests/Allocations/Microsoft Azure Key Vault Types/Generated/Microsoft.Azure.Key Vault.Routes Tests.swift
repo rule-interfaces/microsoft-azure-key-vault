@@ -17,6 +17,13 @@
                     do { Benchmark.consume(try Microsoft.Azure.`Key Vault`.Indirect<Swift.Int64>.coder.parse(&events)) } catch {}
                 }
             }
+            do {
+                let coder = Microsoft.Azure.`Key Vault`.Indirect<Swift.Int64>.coder
+                let value = Microsoft.Azure.`Key Vault`.Indirect<Swift.Int64>(1)
+                var buffer = Microsoft.Azure.`Key Vault`.Indirect<Swift.Int64>.Codec.Buffer()
+                buffer.reserveCapacity(64)
+                Self.record("Microsoft.Azure.`Key Vault`.Indirect.Codec.serialize(_:into:)", expected: 0) { do { Benchmark.consume(try coder.serialize(value, into: &buffer)) } catch {} }
+            }
         }
     }
 #endif
