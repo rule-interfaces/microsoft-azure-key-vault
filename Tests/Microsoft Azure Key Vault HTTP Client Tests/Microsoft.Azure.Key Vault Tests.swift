@@ -24,7 +24,7 @@
             let asked = Mutex<[HTTP.Router.Request]>([])
             let network = HTTP.Client.answered { request in
                 asked.withLock { $0.append(request) }
-                return HTTP.Router.Response(status: .ok, content: reply.utf8.map { Byte($0) })
+                return HTTP.Router.Response(status: .ok, content: [Byte](utf8: reply))
             }
             let client = try Microsoft.Azure.KeyVault.client(
                 token: try Microsoft.Azure.KeyVault.Token("t-test"),
@@ -36,7 +36,7 @@
         }
 
         static func content(_ request: HTTP.Router.Request) -> String {
-            String(decoding: (request.content ?? []).map(\.bitPattern), as: UTF8.self)
+            String(decoding: request.content ?? [], as: UTF8.self)
         }
 
         @Test

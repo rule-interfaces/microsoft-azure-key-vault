@@ -31,7 +31,7 @@ extension `Microsoft.Azure.Key Vault.API.Laws Tests` {
     func `the value of a secret does not show where a request or a reply is printed`() throws {
         let set = MicrosoftAzureKeyVaultContracts.API.Secrets.Request.Set(value: Self.secret)
         let bundle = Microsoft.Azure.KeyVault.SecretBundle(value: Self.secret)
-        let key = Microsoft.Azure.KeyVault.JsonWebKey(d: .init(bytes: "s3cr3t".utf8.map { Byte($0) }))
+        let key = Microsoft.Azure.KeyVault.JsonWebKey(d: .init(bytes: [Byte](utf8: "s3cr3t")))
         let credentials = Microsoft.Azure.KeyVault.IssuerCredentials(accountId: "a", pwd: Self.secret)
 
         #expect(!Self.shown(set).contains(Self.secret))
@@ -52,7 +52,7 @@ extension `Microsoft.Azure.Key Vault.API.Laws Tests` {
     func `a refusal gives the vault's code and message and nothing of the reply beside them`() throws {
         var response = HTTP.Router.Response(
             status: .notFound,
-            content: #"{"error":{"code":"SecretNotFound","message":"No such secret."},"value":"s3cr3t-value"}"#.utf8.map { Byte($0) }
+            content: [Byte](utf8: #"{"error":{"code":"SecretNotFound","message":"No such secret."},"value":"s3cr3t-value"}"#)
         )
         let failure = try Microsoft.Azure.KeyVault.Failure.Refusal().parse(&response)
 
